@@ -1,0 +1,695 @@
+{
+  "generated_from": [
+    "frontend/data/profile.json",
+    "frontend/data/roles.json",
+    "frontend/data/credentials.json",
+    "frontend/data/publications.json",
+    "frontend/data/volunteer.json",
+    "frontend/data/technology.json",
+    "frontend/index.html",
+    "frontend/cmu/index.html",
+    "frontend/cmu/ai-basics.html",
+    "frontend/cmu/chatgpt.html",
+    "frontend/cmu/claude.html",
+    "frontend/cmu/copilot.html",
+    "frontend/cmu/faculty-prep.html",
+    "frontend/cmu/in-the-classroom.html",
+    "frontend/mcp-hackathon.html",
+    "frontend/eleven-to-three.html"
+  ],
+  "profile": {
+    "name": "Troy E. Sybert, MD, MPH, CUA",
+    "title": "Physician Executive | Transformational Leader | Healthcare Innovator",
+    "summary": "As a versatile and value-driven leader with experience spanning diverse healthcare settings, my focus remains steadfast on maintaining a patient-centric commitment while contributing to organizational growth and well-being through relationship building and collaborative decision-making. My approach integrates innovative technologies and data-driven solutions to transform healthcare delivery, consistently bridging the gap between clinical excellence and technological advancement.",
+    "experience": {
+      "clinical_years": 23,
+      "executive_years": 20,
+      "healthcare_it_years": 12
+    },
+    "focus_areas": [
+      "Healthcare Transformation",
+      "Leadership Development",
+      "Organizational Management",
+      "Revenue Cycle Consulting",
+      "Artificial Intelligence",
+      "Clinical Informatics",
+      "Digital Strategy",
+      "Budget/Contracting",
+      "Data Science",
+      "Multiple EMRs",
+      "Quality/Safety",
+      "Multi-Site Facilities"
+    ],
+    "contact_links": [
+      {
+        "platform": "doximity",
+        "url": "https://www.doximity.com/cv/troy",
+        "label": "Doximity Profile"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/in/troy-sybert/",
+        "label": "LinkedIn Profile"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/TroySybert",
+        "label": "X Profile"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@Journey2HealthDoc",
+        "label": "YouTube Channel"
+      },
+      {
+        "platform": "github",
+        "url": "https://github.com/HacksterT",
+        "label": "GitHub Profile"
+      },
+      {
+        "platform": "contact_form",
+        "url": "https://www.troymd.com/#contact",
+        "label": "Contact",
+        "description": "Dr. Sybert accepts inquiries for advisory engagements, speaking, and strategic consulting. Focus areas include clinical AI safety, healthcare AI deployment, physician executive leadership and mentorship, clinical informatics, and population health."
+      }
+    ]
+  },
+  "credentials": {
+    "education": [
+      {
+        "degree": "Doctor of Medicine (MD)",
+        "institution": "UT Southwestern Medical School",
+        "institution_url": "https://www.utsouthwestern.edu/",
+        "location": "Dallas, TX",
+        "years": "1997 - 2001"
+      },
+      {
+        "degree": "Master of Public Health (MPH)",
+        "institution": "University of Texas Medical Branch",
+        "institution_url": "https://www.utmb.edu/spph/students/program-info/master-of-public-health-mph",
+        "location": "Galveston, TX",
+        "years": "2002 - 2005"
+      },
+      {
+        "degree": "Bachelor of Science in Biology",
+        "institution": "University of Houston - Clear Lake",
+        "institution_url": "https://www.uhcl.edu/academics/degrees/biological-science-bs",
+        "location": "Houston, TX",
+        "years": "1994 - 1996",
+        "honors": "Graduated Cum Laude"
+      }
+    ],
+    "postgraduate_training": [
+      {
+        "program": "Internal Medicine/Preventive Medicine Residency",
+        "institution": "University of Texas Medical Branch",
+        "institution_url": "https://www.utmb.edu/internalmedicine/im-residency-program/welcome-to-internal-medicine-residency/welcome-and-program-overview",
+        "location": "Galveston, TX",
+        "years": "2001 - 2005"
+      },
+      {
+        "program": "Internal Medicine Fellowship",
+        "institution": "Mayo Clinic",
+        "institution_url": "https://college.mayo.edu/academics/residencies-and-fellowships/general-internal-medicine-fellowship-minnesota/",
+        "location": "Rochester, MN",
+        "years": "2005"
+      }
+    ],
+    "board_certifications": [
+      {
+        "specialty": "Preventive Medicine and Public Health",
+        "board": "American Board of Preventive Medicine",
+        "board_url": "https://www.theabpm.org/become-certified/specialties/public-health-general-preventive-medicine/",
+        "status": "active",
+        "expiration": "December 31, 2029"
+      },
+      {
+        "specialty": "Clinical Informatics",
+        "board": "American Board of Preventive Medicine",
+        "board_url": "https://www.theabpm.org/become-certified/subspecialties/clinical-informatics/",
+        "status": "active",
+        "expiration": "December 31, 2031"
+      }
+    ],
+    "additional_certifications": [
+      {
+        "certification": "Post Graduate Certificate: Artificial Intelligence and Machine Learning - Business Applications",
+        "organization": "University of Texas at Austin",
+        "credential_url": "https://www.troymd.com/assets/certifications/PGP-AIML_Brochure.pdf",
+        "status": "active",
+        "completion": "Completed August 2025"
+      },
+      {
+        "certification": "Certified Usability Analyst",
+        "organization": "Human Factors International",
+        "credential_url": "https://www.credly.com/badges/c5939bf0-15c4-496b-8722-58740b8bfabe/linked_in_profile",
+        "status": "active",
+        "year": "2024"
+      },
+      {
+        "certification": "Level 1 Military Environmental Exposure Certification",
+        "organization": "American College of Preventive Medicine",
+        "credential_url": "https://www.acpm.org/Education-Events/Military-Environmental-Exposures-Certification",
+        "status": "active",
+        "year": "2023"
+      },
+      {
+        "certification": "Black Belt Six Sigma Lean Thinking",
+        "organization": "American Society for Quality",
+        "status": "inactive",
+        "years": "April 2008 - 2010"
+      }
+    ],
+    "awards": [
+      {
+        "title": "Start-Up TriCities Pitches and Pints",
+        "award": "2nd Place",
+        "year": "2016"
+      },
+      {
+        "title": "Distinguished Alumni",
+        "organization": "College of the Mainland",
+        "year": "2012"
+      },
+      {
+        "title": "Healthcare Heroes",
+        "organization": "Business Journal of the TriCities",
+        "year": "2011"
+      }
+    ]
+  },
+  "career": [
+    {
+      "id": "va-informaticist",
+      "category": "administrative",
+      "title": "Physician Informaticist",
+      "company": "U.S. Department of Veterans Affairs",
+      "location": "Washington D.C.",
+      "dates_display": "May 2023 - Present",
+      "job_description": "Subject matter and policy expert on foundational methods and capabilities to support patient safety and health information systems for the delivery of healthcare. This position supports and collaborates with clinicians, researchers, educators, technical staff, and administrators across federal programs, field facilities, other federal agencies, and the private sector.",
+      "accomplishments": [
+        "AI Innovation: Developed machine learning solutions for healthcare IT operations",
+        "Policy & Strategy: Authors policies and guidance documents as SME, improving clinical quality and interoperability across VA programs and field facilities.",
+        "Data Analytics: Spearheads data analytics initiatives using PowerBI and Azure Synapse, boosting risk identification and decision-making visibility in healthcare operations.",
+        "System Support: Drive safety and process improvements in EMR systems (CPRS/Vista, Oracle Health), scaling technology adoption across diverse stakeholders."
+      ]
+    },
+    {
+      "id": "aahs-cmo",
+      "category": "administrative",
+      "title": "Chief Medical Officer",
+      "company": "American Academic Health System",
+      "location": "Philadelphia, PA",
+      "dates_display": "November 2018 - March 2019",
+      "job_description": "Responsible for quality/safety and medical staff affairs. In addition, had direct leadership over multiple departments including Information Technology, Case Management, and Health Information Management.",
+      "accomplishments": [
+        "Served as an interim CIO during an IT transition",
+        "Responsible for Physician Advisor Program for Revenue Cycle, seeing an improvement in documentation leading to CMI increases (1.4 to 1.7) through realigning UR program/partnering with physicians",
+        "Served as liaison between medical staff and hospital leadership"
+      ]
+    },
+    {
+      "id": "troymd-ceo",
+      "category": "administrative",
+      "title": "CEO/Consultant",
+      "company": "TroyMD Wellness, PLLC",
+      "location": "Johnson City, TN",
+      "dates_display": "May 2016 - May 2023",
+      "job_description": "As CEO and consultant, I provided services to a variety of clients. Client names are available on request. Various interim roles include CMO, CIO, COO, Physician Advisor, Informaticist, Regional President, and Medical Director.",
+      "accomplishments": [
+        "Responsible for assessing the status of quality/service and developing a plan to improve national standings",
+        "Focused engagement for developing the strategy and 3 use cases for the healthcare vertical of a technology company using wearable technology",
+        "In-kind Medical Director for community-based business coalition promoting healthy lifestyles (HealthyKingsport.org)",
+        "Worked with major theme park on COVID reopening strategy",
+        "Deployed a Continuous Improvement initiative in partnership with the parent organization",
+        "Assessment of quality/service and communication/leadership development supporting physician and administrative leaders in large academic hospital",
+        "Developed comprehensive physician engagement and communication plan for multiple medical staffs",
+        "Creation of mortality review program/sepsis care improvement program",
+        "Physician Advisor for leadership development, clinical and technology solutions review, medical analytics",
+        "Led recruitment efforts signing 8 hospitalists, 3 medical directors, and 4 ER physicians",
+        "Conducted physician contract overhaul resulting in savings close to $1 million dollars",
+        "Service line strategic development including hospitalist, ER, vascular surgery, interventional radiology, primary care, behavioral health, and virtual health",
+        "Throughput assessment and execution improving aLOS from 5.9 to 5.1 utilizing Clinical Documentation Improvement (CDI) program development",
+        "Significant increase in provider revenue through improved contract management and productivity gains; Cost-savings of greater than $1 million through restructuring over 1st year",
+        "Company-wide Revenue improvement using A3/Six Sigma",
+        "Implemented data governance and analytics strategy",
+        "Interim COO/CMO responsible for bankruptcy navigation and corporate integrity agreement compliance, while optimizing operations, contracting, and supply chain"
+      ]
+    },
+    {
+      "id": "capella-cmo",
+      "category": "administrative",
+      "title": "Executive Vice President, Chief Medical Officer",
+      "company": "Capella Health System",
+      "location": "Nashville, TN",
+      "dates_display": "September 2014 - October 2015",
+      "job_description": "This role, reporting to the System CEO, had responsibility for all quality and service excellence initiatives as well as ensuring that physician leaders are continuously involved in shaping the company's vision and future strategies.",
+      "accomplishments": [
+        "Led the development of the corporate strategy of quality and safety with the National Physician Leadership Group, which was the platform of physician engagement across the spectrum of the hospitals",
+        "Developed and deployed a national physician leadership development program",
+        "Led multiple performance improvement initiatives resulting in over $200,000 of savings and better care",
+        "Served on oversight committee of (Medical Univ South Carolina) MUSC-Capella Network, charged with improving regional care via population health strategies, service line development strategies, and Quality Improvement Strategies, integrating medical staff into the newly formed academic-private relationship",
+        "Responsible for deploying the use of Crimson data to drive improvement efforts across many opportunities. Managed the Advisory Board contract along with a Performance Improvement Program across all hospitals"
+      ]
+    },
+    {
+      "id": "wellmont-vp",
+      "category": "administrative",
+      "title": "System Vice President, Chief Quality and Medical Information Officer",
+      "company": "Wellmont Health System",
+      "location": "Kingsport, TN",
+      "dates_display": "March 2010 - September 2014",
+      "job_description": "This role, reporting to the System COO, had responsibilities including operations in quality, safety, service, education, and information technology. Managed a budget of ~$5 million dollars and 55 FTEs.",
+      "accomplishments": [
+        "Developed governance structure around change management used for system-wide decision-making for 7 hospitals and 5 medical staffs",
+        "Multiple process improvement projects, including the overhaul of the root cause analysis process which resulted in ~7% reduction in safety events system-wide",
+        "Enterprise optimization and deployment of 2 EMRs (McKesson and Epic), resulting in maximum incentive dollars totaling > $40 million dollars",
+        "Contract/vendor management to include numerous software vendors (Epic, Press Ganey, and Comparion)"
+      ]
+    },
+    {
+      "id": "utmb-cmo",
+      "category": "administrative",
+      "title": "Chief Medical Officer, Hospital and Clinic",
+      "company": "University of Texas Medical Branch",
+      "location": "Galveston, TX",
+      "dates_display": "July 2006 - March 2010",
+      "job_description": "My role covered both the hospital and clinic operation of the Texas Department of Criminal Justice/Correctional Managed Care (TDCJ/CMC) Campus.",
+      "accomplishments": [
+        "Created a 12 doc/4 midlevel provider group that managed hospital and skilled nursing patients",
+        "Developed and managed, including the budget, the skilled nursing and obs units",
+        "Oversaw robust UR program as well as multiple quality and safety projects",
+        "Most specialties represented with ~40,000 visits per year (includes ~6 to 7k visits annually of telehealth) delivering about $14 million in revenue to the Faculty Group Practice",
+        "Focused on workflows within the clinic, coordination with Hospital operations and PCPs in the prison facilities, subspecialty UR Program, relationship management with chair/chiefs of all departments",
+        "Focused on quality outcomes of delays in care, reduction in unnecessary visits, and provider satisfaction",
+        "~150,000 lives covered in an early ACO-like model",
+        "Disaster Preparedness, including the transitioning of the location of operations of Hospital and Clinics in the wake of Hurricane Ike"
+      ]
+    },
+    {
+      "id": "quillen-primary",
+      "category": "clinical",
+      "title": "Primary Care/Chief Perioperative Medicine",
+      "company": "Veterans Affairs Medical Center",
+      "location": "Johnson City, TN",
+      "dates_display": "May 2023 - May 2024",
+      "job_description": "Clinical Duties",
+      "accomplishments": []
+    },
+    {
+      "id": "p4h-ceo",
+      "category": "clinical",
+      "title": "CEO/Physician",
+      "company": "Partners for Health, PLLC",
+      "location": "Johnson City, TN",
+      "dates_display": "August 2023 - December 2025",
+      "job_description": "Served as a primary care physician in addition to serving as a medical director for their overall program, including their Intensive Outpatient Program.",
+      "accomplishments": [
+        "Established online model of care to serve 2 distinct locations across the state of Tennessee",
+        "Facilitated with contracting as we created an Intensive Outpatient Program"
+      ]
+    },
+    {
+      "id": "healthyme-md",
+      "category": "clinical",
+      "title": "Primary Care Physician",
+      "company": "HealthyMe PLLC",
+      "location": "Johnson City, TN",
+      "dates_display": "February 2021 - December 2021",
+      "job_description": "I started my own primary care clinic.",
+      "accomplishments": []
+    },
+    {
+      "id": "medicalcare-md",
+      "category": "clinical",
+      "title": "Primary Care Physician",
+      "company": "Medical Care PLLC",
+      "location": "Elizabethton, TN",
+      "dates_display": "June 2018 - October 2018",
+      "job_description": "This role was a full-time clinical position and ended when I got a job as CMO at AAHS.",
+      "accomplishments": []
+    },
+    {
+      "id": "utmb-hospitalist",
+      "category": "clinical",
+      "title": "Hospitalist",
+      "company": "University of Texas Medical Branch",
+      "location": "Galveston, TX",
+      "dates_display": "July 2006 - March 2010",
+      "job_description": "This correctional medicine position started as 80% to 90% clinical while I recruited to build a hospitalist program. After the first year, I became the CMO of the Texas Department of Criminal Justice Hospital with about 75% clinical. At the time of my departure, I was 50% clinical.",
+      "accomplishments": []
+    },
+    {
+      "id": "mayo-locums",
+      "category": "clinical",
+      "title": "Hospitalist-Locums",
+      "company": "EnhanceMed, Mayo Clinic",
+      "location": "Rochester, MN",
+      "dates_display": "January 2006 - June 2006",
+      "job_description": "In this role, I provided coverage on the weekends for outlying hospitals.",
+      "accomplishments": []
+    },
+    {
+      "id": "cornerstone-md",
+      "category": "clinical",
+      "title": "Physician",
+      "company": "Cornerstone Hospital Sterling Healthcare",
+      "location": "Webster, TX",
+      "dates_display": "December 2003 - January 2007",
+      "job_description": "In this role with this long-term acute care facility (LTAC), I provided night and weekend coverage during electives and didactic periods in my residency and graduate studies.",
+      "accomplishments": []
+    },
+    {
+      "id": "gchd-md",
+      "category": "clinical",
+      "title": "Physician",
+      "company": "Galveston County Health District",
+      "location": "Galveston, TX",
+      "dates_display": "December 2003 - June 2005",
+      "job_description": "In this role with this federally qualified health center, I provided primary care and urgent care coverage services through our county health district.",
+      "accomplishments": []
+    },
+    {
+      "id": "king-faculty",
+      "category": "academic",
+      "title": "Faculty",
+      "company": "King University",
+      "location": "Bristol, TN",
+      "dates_display": "March 2014 - December 2015",
+      "job_description": "Develop and taught courses in the Health Administration Program",
+      "accomplishments": [
+        "Course development for \"Current Topics in Health Informatics\" and \"Healthcare Information Systems\"",
+        "Designed and taught curriculum"
+      ]
+    },
+    {
+      "id": "etsu-faculty",
+      "category": "academic",
+      "title": "Faculty",
+      "company": "East Tennessee State University, College of Public Health",
+      "location": "Johnson City, TN",
+      "dates_display": "January 2012 - December 2014",
+      "job_description": "Provided occasional lectures and practicum opportunities for master's public health students.",
+      "accomplishments": [
+        "Course development and teaching of Healthcare Administration and Leadership"
+      ]
+    },
+    {
+      "id": "utmb-faculty",
+      "category": "academic",
+      "title": "Assistant Professor, Internal Medicine, Full Time",
+      "company": "University of Texas Medical Branch",
+      "location": "Galveston, TX",
+      "dates_display": "July 2006 - March 2010",
+      "job_description": "Teaching responsibilities for clinical and didactic activities.",
+      "accomplishments": [
+        "Practicum and course development: Healthcare Administration and Leadership"
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "kind": "faculty_role",
+      "id": "king-faculty",
+      "category": "academic",
+      "title": "Faculty",
+      "company": "King University",
+      "location": "Bristol, TN",
+      "dates_display": "March 2014 - December 2015",
+      "job_description": "Develop and taught courses in the Health Administration Program",
+      "accomplishments": [
+        "Course development for \"Current Topics in Health Informatics\" and \"Healthcare Information Systems\"",
+        "Designed and taught curriculum"
+      ]
+    },
+    {
+      "kind": "faculty_role",
+      "id": "etsu-faculty",
+      "category": "academic",
+      "title": "Faculty",
+      "company": "East Tennessee State University, College of Public Health",
+      "location": "Johnson City, TN",
+      "dates_display": "January 2012 - December 2014",
+      "job_description": "Provided occasional lectures and practicum opportunities for master's public health students.",
+      "accomplishments": [
+        "Course development and teaching of Healthcare Administration and Leadership"
+      ]
+    },
+    {
+      "kind": "faculty_role",
+      "id": "utmb-faculty",
+      "category": "academic",
+      "title": "Assistant Professor, Internal Medicine, Full Time",
+      "company": "University of Texas Medical Branch",
+      "location": "Galveston, TX",
+      "dates_display": "July 2006 - March 2010",
+      "job_description": "Teaching responsibilities for clinical and didactic activities.",
+      "accomplishments": [
+        "Practicum and course development: Healthcare Administration and Leadership"
+      ]
+    },
+    {
+      "kind": "cmu_session",
+      "title": "AI Pathways",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the Health Administration Division's AI Pathways program.",
+      "url": "https://www.troymd.com/cmu/"
+    },
+    {
+      "kind": "cmu_session",
+      "title": "AI Basics Office Hours",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the AI Basics stages of AI Pathways.",
+      "url": "https://www.troymd.com/cmu/ai-basics"
+    },
+    {
+      "kind": "cmu_session",
+      "title": "ChatGPT Office Hours",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the ChatGPT stages of AI Pathways.",
+      "url": "https://www.troymd.com/cmu/chatgpt"
+    },
+    {
+      "kind": "cmu_session",
+      "title": "Claude Office Hours",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the Claude stages of AI Pathways.",
+      "url": "https://www.troymd.com/cmu/claude"
+    },
+    {
+      "kind": "cmu_session",
+      "title": "Copilot Office Hours",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the Copilot stages of AI Pathways.",
+      "url": "https://www.troymd.com/cmu/copilot"
+    },
+    {
+      "kind": "cmu_session",
+      "title": "Faculty Prep Office Hours",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the Faculty Prep stages of AI Pathways.",
+      "url": "https://www.troymd.com/cmu/faculty-prep"
+    },
+    {
+      "kind": "cmu_session",
+      "title": "In the Classroom Office Hours",
+      "organization": "CMU Health Administration Division",
+      "summary": "Office hours session guides for the In the Classroom stages of AI Pathways.",
+      "url": "https://www.troymd.com/cmu/in-the-classroom"
+    }
+  ],
+  "work": [
+    {
+      "type": "project",
+      "title": "Healthcare IT Ticket Triaging System",
+      "summary": "AI-powered intelligent ticket classification and routing system built on Azure platform for patient safety ticket prioritization"
+    },
+    {
+      "type": "project",
+      "title": "High-Accuracy Document Parsing & RAG System",
+      "summary": "Advanced parsing and Retrieval-Augmented Generation (RAG) system using cutting-edge document intelligence"
+    },
+    {
+      "type": "project",
+      "title": "Epic Project Writing Assistant",
+      "summary": "AI system using aggressive prompt engineering to convert strategic plans into actionable Epic-style project documentation",
+      "url": "https://cortivus.com/portfolio/execution/"
+    },
+    {
+      "type": "project",
+      "title": "Lean Agile Methodology Deployment",
+      "summary": "Leading federal healthcare team in adopting Lean Agile methodologies for healthcare projects"
+    },
+    {
+      "type": "project",
+      "title": "Strategic Mentoring Program (Lead with Precision)",
+      "summary": "1-on-1 strategic partnership combining executive coaching, AI tools (Curriculum Utility + Project Writer), and actionable frameworks",
+      "url": "https://cortivus.com/education/"
+    },
+    {
+      "type": "project",
+      "title": "Curriculum Utility",
+      "summary": "AI-powered framework for rapidly designing custom educational programs. Creates phase-based learning experiences with core ideas, AI teacher interactions, activities, and reflection.",
+      "url": "https://cortivus.com/portfolio/curriculum/"
+    },
+    {
+      "type": "project",
+      "title": "EMR Deployments & Optimization",
+      "summary": "Enterprise-scale EMR deployments and optimization initiatives across multiple healthcare systems"
+    },
+    {
+      "type": "project",
+      "title": "Interim CIO & Informatics Department Creation",
+      "summary": "Served as interim CIO during IT department transitions, establishing informatics departments and building clinical informatics infrastructure within healthcare systems"
+    },
+    {
+      "type": "project",
+      "title": "Federal Healthcare Analytics Platforms (various)",
+      "summary": "Comprehensive analytics and automation projects leveraging Microsoft Power Platform and Azure"
+    },
+    {
+      "type": "project",
+      "title": "Revenue Optimization - Monarch Behavioral Health",
+      "summary": "Deployed A3/DMAIC methodology system-wide combined with Cortivus Engagement Model focusing on physician mentorship, tactical communication strategies, governance structures, and leadership development"
+    },
+    {
+      "type": "project",
+      "title": "Cloud Resume Website (TroyMD.com)",
+      "summary": "Professional portfolio built with modern static architecture, deployed on GitHub Pages",
+      "url": "https://troymd.com"
+    },
+    {
+      "type": "project",
+      "title": "Cortivus Website (Cortivus.com)",
+      "summary": "Modern cloud-hosted website showcasing services, products, and company mission",
+      "url": "https://cortivus.com"
+    },
+    {
+      "type": "project",
+      "title": "Journey2Health - AI Health Coach & Telemedicine Platform",
+      "summary": "Graph database-driven AI Health Coach platform providing personalized health guidance and chronic disease management. Built on learnings from 2-year telemedicine program serving 200+ residents in rural Tennessee (2-site holistic care using Practice Fusion EMR, Google Workspace, JotForm).",
+      "url": "https://cortivus.com/portfolio/journey2health/"
+    },
+    {
+      "type": "project",
+      "title": "Cortivus - Healthcare AI Consulting & Products",
+      "summary": "Healthcare AI consulting platform bringing together executive education (Lead with Precision mentoring), automation tools (Curriculum Utility, Project Writer), and the Journey2Health AI Health Coach",
+      "url": "https://cortivus.com"
+    },
+    {
+      "type": "project",
+      "title": "VA OIG Recommendations MCP Server",
+      "summary": "A Model Context Protocol server that lets AI assistants answer cross-report questions about VA Office of Inspector General findings, with every answer traced to a source report. GSA MCP Server and AI Agent Government Hackathon entry.",
+      "url": "https://www.troymd.com/mcp-hackathon"
+    },
+    {
+      "type": "project",
+      "title": "Eleven to Three: a health system leadership simulation",
+      "summary": "A competitive twelve-week simulation of an ambient clinical AI deployment, for graduate health administration programs. Two teams, two hospitals, one market.",
+      "url": "https://www.troymd.com/eleven-to-three"
+    },
+    {
+      "type": "article",
+      "title": "Innovation in Healthcare: Current State & Future Needs",
+      "summary": "Schlosser R, Reddy S, Willis D, Sybert TE. HealthTrust. September 2017.",
+      "date": "September 2017",
+      "url": "https://healthtrustpg.com/wp-content/uploads/2017/09/Real-World-Healthcare-Innovation.pdf"
+    },
+    {
+      "type": "article",
+      "title": "In the Literature: Staph Endocarditis, METS, COPD, CPGs & More",
+      "summary": "Keller B, Enzler D, Sybert TE. The Hospitalist. September 2005.",
+      "date": "September 2005",
+      "url": "https://www.the-hospitalist.org/hospitalist/article/122997/staph-endocarditis-mets-copd-cpgs-more"
+    },
+    {
+      "type": "article",
+      "title": "Big Data. Big Changes. What's the Big Idea?",
+      "summary": "Sybert TE. Tennessee Medicine. June 2014.",
+      "date": "June 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25558523/"
+    },
+    {
+      "type": "article",
+      "title": "Observations on the State of Colorectal Cancer Screening in the Hispanic Population (Thesis)",
+      "summary": "Sybert TE, Philips BU. University of Texas School of Biomedical Sciences. May 2005.",
+      "date": "May 2005"
+    },
+    {
+      "type": "article",
+      "title": "Superoxide Production After Spinal Injury Detected by Microperfusion of Cytochrome c",
+      "summary": "Liu D, Sybert TE, Qian H, Liu J. Free Radical Biology and Medicine. August 1998.",
+      "date": "August 1998",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0891584998000550?via%3Dihub"
+    },
+    {
+      "type": "article",
+      "title": "Nitric oxide-dependent modulation of sympathetic neural control of oxygenation in exercising human skeletal muscle",
+      "summary": "Chavoshan B, Sander M, Sybert TE, Hansen J, Victor RG, Thomas GD. The Journal of Physiology. April 2002.",
+      "date": "April 2002",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/epdf/10.1113/jphysiol.2001.013153"
+    },
+    {
+      "type": "talk",
+      "title": "Artificial Intelligence in Medicine",
+      "summary": "Internal Medicine Residency Program, Quillen College of Medicine, ETSU, Johnson City, TN",
+      "date": "May 2026",
+      "url": "https://www.troymd.com/assets/presentations/Quillen_AI_2026.pdf"
+    },
+    {
+      "type": "talk",
+      "title": "Organizational Change via Provider Engagement",
+      "summary": "Mental Health Corporation of America (MHCA) Summer Conference, Raleigh, NC",
+      "date": "August 2022",
+      "url": "https://www.troymd.com/assets/presentations/August2022.pdf",
+      "video_url": "https://youtu.be/O3jceG53nCw?si=MIBTWPPOBrqLVu5m"
+    },
+    {
+      "type": "talk",
+      "title": "People and Programs: A Management Philosophy",
+      "summary": "EPIC National Users Forum, Verona, WI",
+      "date": "August 2013",
+      "url": "https://www.troymd.com/assets/presentations/August2013.pdf"
+    },
+    {
+      "type": "talk",
+      "title": "Creating a Technology Singularity in Your Organization",
+      "summary": "University of Virginia-Wise Symposium, Wise, VA",
+      "date": "October 2010",
+      "url": "https://www.troymd.com/assets/presentations/October2010.pdf"
+    },
+    {
+      "type": "talk",
+      "title": "Negative Predictor Variables in Colorectal Cancer Screening in Hispanic and non-Hispanic Whites",
+      "summary": "American College of Physicians Regional Meeting, Galveston, TX",
+      "date": "May 2005"
+    },
+    {
+      "type": "talk",
+      "title": "Comparison of Recommendations Targeted Towards High-risk Groups in Cancer Screening Guidelines",
+      "summary": "American College of Preventive Medicine National Meeting, Orlando, FL",
+      "date": "February 2004"
+    },
+    {
+      "type": "press",
+      "title": "Troy Sybert focused on bringing Walmart model to healthcare",
+      "summary": "Teknovation.biz",
+      "date": "April 2017",
+      "url": "https://www.teknovation.biz/troy-sybert-focused-bringing-walmart-model-healthcare/"
+    },
+    {
+      "type": "press",
+      "title": "Why we switched to Epic",
+      "summary": "Becker's Hospital Review",
+      "date": "September 2014",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/why-we-switched-to-epic.html"
+    },
+    {
+      "type": "press",
+      "title": "Automated for the Greater Good",
+      "summary": "HealthTrust The Source",
+      "date": "Q4 2021",
+      "url": "https://healthtrustpg.com/thesource/technology-innovation/technological-advancements/automated-for-the-greater-good/"
+    }
+  ]
+}

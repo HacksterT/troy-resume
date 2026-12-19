@@ -203,6 +203,16 @@ The site includes a client-side FAQ chatbot that answers questions about Troy's 
 
 **Data**: FAQ data stored in `data/faq.json`. Each Q&A includes keywords, question, and detailed answer. Easy to update and expand without code changes.
 
+## WebMCP Test
+
+`frontend/cv-index.json` (served at `/cv-index.json`) is a static JSON index of the public CV content: profile, credentials, career, teaching (faculty roles plus the CMU AI Pathways session guides) and work (projects, talks, articles, press). `frontend/js/webmcp.js` is an ES module, loaded from `index.html`, that registers four read-only tools with a browser agent when the page exposes `window.toolManager.registerTool` (W3C draft) or `document.modelContext.registerTool` (Chrome). In browsers with neither API it does nothing: no fetch, no listeners, no console output. The tools are `get_profile`, `get_credentials` (optional `category`), `search_background` (`query`, optional `limit`) and `list_work` (optional `type`); each reads the index on first call and returns plain JSON.
+
+The index is maintained by hand, copied verbatim from `frontend/data/*.json`, `index.html` and the public pages listed in its `generated_from` field (the CMU pages, `mcp-hackathon.html`, `eleven-to-three.html`). When you edit a data file or one of those pages, update `cv-index.json` to match. The test "matches a fresh derivation from the data files" rebuilds the expected index from those sources and fails when the two drift. Run the tests with Node (no dependencies):
+
+```bash
+node --test "tests/*.test.mjs"
+```
+
 ## Future Enhancements
 
 - **AI-Powered Chat**: Upgrade to GPT/Claude API with dynamic hosting
